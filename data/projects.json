@@ -1,0 +1,102 @@
+[
+    {
+        "id": "risc-v-processor",
+        "title": "RISC-V Processor",
+        "category": "Computer Architecture / VLSI",
+        "status": "academic",
+        "tagline": "A custom implementation of the RISC-V ISA from the ground up.",
+        "description": "Designed and simulated a single-cycle/pipelined RISC-V processor. Involved crafting the ALU, Control Unit, and Register Files, focusing on instruction throughput and hardware efficiency.",
+        "tech": [
+            "Verilog",
+            "VHDL",
+            "Logisim",
+            "Assembly"
+        ],
+        "image": "images/risc-v.webp",
+        "link": "#",
+        "github": "https://github.com/ntini773"
+    },
+    {
+        "id": "splatt3r-sfm",
+        "title": "Splatt3r-SFM",
+        "category": "Computer Vision / Robotics",
+        "status": "research",
+        "tagline": "3D scene reconstruction via Structure from Motion.",
+        "description": "Implemented a pipeline to reconstruct 3D geometry from a sequence of 2D images. Utilizes feature detection, matching, and triangulation to generate dense point clouds.",
+        "tech": [
+            "OpenCV",
+            "Python",
+            "NumPy",
+            "SFM Pipelines"
+        ],
+        "image": "images/splatt3r.webp",
+        "link": "#",
+        "github": "https://github.com/ntini773"
+    },
+    {
+        "id": "nfs",
+        "title": "Network File System",
+        "category": "Operating Systems / Distributed Systems",
+        "status": "academic",
+        "tagline": "A robust, C-based distributed file management system.",
+        "description": "Built a functional NFS capable of handling remote file operations across a network. Features include client-server synchronization, directory traversal, and concurrent access handling.",
+        "tech": [
+            "C",
+            "Socket Programming",
+            "Multithreading"
+        ],
+        "image": "images/nfs.webp",
+        "link": "#",
+        "github": "https://github.com/ntini773"
+    },
+    {
+        "id": "gate-flow",
+        "title": "Gate_Flow",
+        "category": "Automation / Flow Systems",
+        "status": "production",
+        "tagline": "Seamless visitor flow through entry gates.",
+        "description": "A system designed to streamline and optimize visitor movement through entry gates, ensuring smooth flow, minimal wait times, and efficient crowd management with collision avoidance.",
+        "tech": [
+            "Python",
+            "C++",
+            "Simulation"
+        ],
+        "image": "images/gateflow.webp",
+        "link": "#",
+        "github": "https://github.com/ntini773"
+    },
+    {
+        "id": "buy-sell",
+        "title": "BUY-SELL",
+        "category": "Full-Stack Development",
+        "status": "production",
+        "tagline": "A community marketplace for localized trading.",
+        "description": "Developed a platform for users to list, buy, and sell goods within a community. Integrated user authentication, database management for listings, and a responsive frontend.",
+        "tech": [
+            "React.js",
+            "Node.js",
+            "Express",
+            "MongoDB"
+        ],
+        "image": "images/buysell.webp",
+        "link": "#",
+        "github": "https://github.com/ntini773"
+    },
+    {
+        "id": "chubb-churns",
+        "title": "ChubbChurns",
+        "category": "Machine Learning / Data Science",
+        "status": "academic",
+        "tagline": "Predictive analytics for customer retention.",
+        "description": "Built a machine learning model to predict customer churn based on historical behavioral data. Includes data cleaning, feature engineering, and performance evaluation using Scikit-learn.",
+        "tech": [
+            "Python",
+            "Pandas",
+            "Scikit-learn",
+            "Matplotlib"
+        ],
+        "image": "images/chubbchurns.webp",
+        "link": "#",
+        "github": "https://github.com/ntini773"
+    }
+]

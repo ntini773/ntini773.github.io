@@ -1,0 +1,106 @@
+{
+    "name": "Nitin Grandhi",
+    "fullName": "Nitin (Rama Sai) Grandhi",
+    "title": "Robotics Researcher · ML Engineer",
+    "subtitle": "ECE Undergrad @ IIIT Hyderabad · Robotics Research Center",
+    "credentials": [
+        "Undergraduate Researcher, Robotics Research Center",
+        "3× Dean's List, IIIT Hyderabad"
+    ],
+    "bio": "I'm an Electronics & Communication Engineering student at IIIT Hyderabad, currently researching at the Robotics Research Center. My work sits at the intersection of perception, planning, and hardware — from designing RISC-V processors at the gate level to building 3D reconstruction pipelines for autonomous systems. I care about code that ships, systems that scale, and engineering that solves real problems.",
+    "avatar": "images/avatar.webp",
+    "researchInterests": [
+        "Autonomous Navigation & SLAM",
+        "3D Scene Reconstruction",
+        "Sensor Fusion for Mobile Robots",
+        "Hardware-Software Co-design"
+    ],
+    "skillCategories": [
+        {
+            "category": "Languages & Frameworks",
+            "production": [
+                "C++",
+                "Python",
+                "C",
+                "Verilog/VHDL"
+            ],
+            "research": [
+                "PyTorch",
+                "ROS2",
+                "OpenCV",
+                "NumPy"
+            ]
+        },
+        {
+            "category": "Systems & Tools",
+            "production": [
+                "Linux",
+                "Git",
+                "Docker",
+                "Socket Programming"
+            ],
+            "research": [
+                "Gazebo",
+                "RViz",
+                "Logisim",
+                "ModelSim"
+            ]
+        },
+        {
+            "category": "Domains",
+            "items": [
+                "Computer Vision",
+                "Robotics & SLAM",
+                "Computer Architecture",
+                "Machine Learning",
+                "Embedded Systems",
+                "Distributed Systems"
+            ]
+        }
+    ],
+    "timeline": [
+        {
+            "year": "2023",
+            "title": "IIIT Hyderabad — B.Tech ECE",
+            "description": "Admitted with AIR 4932 (JEE Advanced). Started building foundational projects in digital design and systems programming."
+        },
+        {
+            "year": "2024",
+            "title": "Dean's List & First Systems",
+            "description": "Designed a pipelined RISC-V processor in Verilog. Built a distributed Network File System in C. Received Dean's List recognition."
+        },
+        {
+            "year": "2025",
+            "title": "Robotics Research Center",
+            "description": "Joined RRC as undergraduate researcher. Working on autonomous navigation, sensor fusion, and 3D scene reconstruction."
+        },
+        {
+            "year": "2026",
+            "title": "Building Forward",
+            "description": "Expanding into real-time perception systems, full-stack development, and open-source contributions."
+        }
+    ],
+    "achievements": [
+        {
+            "label": "Dean's List",
+            "value": "3×",
+            "description": "Outstanding academic performance"
+        },
+        {
+            "label": "JEE Advanced",
+            "value": "AIR 4932",
+            "description": "Top 0.5% of 200K+ candidates"
+        },
+        {
+            "label": "JEE Mains",
+            "value": "AIR 9292",
+            "description": "Top 1% of 1.1M+ candidates"
+        }
+    ],
+    "links": {
+        "github": "https://github.com/ntini773",
+        "linkedin": "#",
+        "scholar": "#",
+        "email": "nitin.grandhi@research.iiit.ac.in"
+    }
+}
